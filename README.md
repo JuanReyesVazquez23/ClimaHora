@@ -3,7 +3,7 @@
 ClimaHora es una Progressive Web App (PWA) moderna enfocada en mostrar información meteorológica en tiempo real de manera rápida, ligera y visualmente atractiva.
 
 🔗 Demo en vivo:  
-https://climahoradelmundo.netlify.app/
+https://climahora.netlify.app/
 
 ---
 
