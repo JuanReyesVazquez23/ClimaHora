@@ -1,41 +1,40 @@
-# 🌦️ ClimaHora
+🌦️ ClimaHora
 
-ClimaHora es una Progressive Web App (PWA) moderna enfocada en mostrar información meteorológica en tiempo real de manera rápida, ligera y visualmente atractiva.
+ClimaHora is a modern Progressive Web App (PWA) designed to provide real-time weather information in a fast, lightweight, and visually appealing way.
 
-🔗 Demo en vivo:  
+🔗 Website Live:
 https://climahora.netlify.app/
 
 ---
 
-# ✨ Características
+✨ Features
 
-- 🌍 Consulta del clima en diferentes ciudades del mundo
-- 🌡️ Temperatura actual y sensación térmica
-- 💧 Humedad y velocidad del viento
-- ☁️ Estado del clima en tiempo real
-- 🕒 Pronóstico por horas
-- 📱 Diseño responsive para móviles y PC
-- ⚡ Carga rápida y optimizada
-- 📲 Instalable como aplicación (PWA)
-- 🔄 Funcionamiento offline básico mediante Service Worker
+- 🌍 Check the weather in cities around the world
+- 🌡️ Current temperature and feels-like temperature
+- 💧 Humidity and wind speed
+- ☁️ Real-time weather conditions
+- 🕒 Hourly forecast
+- 📱 Responsive design for mobile devices and desktops
+- ⚡ Fast and optimized loading
+- 📲 Installable as an application (PWA)
+- 🔄 Basic offline functionality through a Service Worker
 
 ---
 
-# 🚀 Tecnologías utilizadas
+🚀 Technologies Used
 
 - HTML5
 - CSS3
 - JavaScript
 - Service Workers
 - Manifest.json
-- API meteorológica
+- Weather API
 - Netlify
 
 ---
 
-# 📂 Estructura del proyecto
+📂 Project Structure
 
-```bash
 ClimaHora/
 │
 ├── index.html
@@ -45,63 +44,50 @@ ClimaHora/
 ├── sw.js
 ├── offline.html
 └── icons/
-```
 
 ---
 
-# 📥 Instalación local
+📥 Local Installation
 
-## 1. Clonar el repositorio
+1. Clone the repository
 
-```bash
 git clone https://github.com/JuanReyesVazquez23/ClimaHora.git
-```
 
-## 2. Entrar al proyecto
+2. Navigate to the project directory
 
-```bash
 cd ClimaHora
-```
 
-## 3. Abrir el proyecto
+3. Open the project
 
-Abrir `index.html` en el navegador.
-
----
-
-# 🌐 Deploy
-
-La aplicación está desplegada en Netlify:
-
-https://climahoradelmundo.netlify.app/
+Open "index.html" in your web browser.
 
 ---
 
-# 🔐 Seguridad
+🔐 Security
 
-Las API keys utilizadas fueron ofuscadas para evitar exposición directa en el código fuente.
+The API keys used in this project have been obfuscated to prevent direct exposure in the source code.
 
 ---
 
-# 📱 PWA
+📱 Progressive Web App (PWA)
 
-ClimaHora puede instalarse como aplicación en dispositivos compatibles gracias al soporte de:
+ClimaHora can be installed as an application on supported devices thanks to:
 
 - Manifest.json
 - Service Workers
-- Caché offline
+- Offline caching
 
 ---
 
-# 👨‍💻 Autor
+👨‍💻 Author
 
-Desarrollado por Juan Reyes.
+Developed by Juan Reyes.
 
-GitHub:  
+GitHub:
 https://github.com/JuanReyesVazquez23
 
 ---
 
-# 📄 Licencia
+📄 License
 
-Proyecto desarrollado con fines educativos y personales.
+This project was developed for educational and personal purposes.
