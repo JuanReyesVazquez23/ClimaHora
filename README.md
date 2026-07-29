@@ -44,23 +44,6 @@ ClimaHora/
 ├── sw.js
 ├── offline.html
 └── icons/
-
----
-
-📥 Local Installation
-
-1. Clone the repository
-
-git clone https://github.com/JuanReyesVazquez23/ClimaHora.git
-
-2. Navigate to the project directory
-
-cd ClimaHora
-
-3. Open the project
-
-Open "index.html" in your web browser.
-
 ---
 
 🔐 Security
